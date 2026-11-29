@@ -409,7 +409,7 @@ if (GEN_PLOT_png) { ggsave("actual_data/ggplot2/3H_fus.png", plot = fu_hist_all_
 
 
 
-#### p values of monotone null, combined and individual --- Figure A10
+#### p values of monotone null, combined and individual --- Figure A11
 outcome_lst = c("homicidio", "lesiones", "hpersonas", "hcarros", "hmotos", "crimeindex")
 outcome_lst_names = c("homicides", "assault", "robbery", "car theft", "moto theft", "crime index")
 tstat_lst_names = c("DiM", "rs5", "rs20")

@@ -87,8 +87,8 @@ The `simulation` folder contains scripts for the simulation results using module
 ### 2.5 Appendix E "Extension to Arbitrary Designs"
 
 * Table A4 Leiden algorithm number of communities: `cliquetest/Leiden_repetitions.R`
-* Figure A4--A6 illustration of Leiden and naive splitting:  `cliquetest/Rimages_repetition.R`
-* Figure A7 and Table A5 simulation power: `cliquetest/Clique_power.R`
+* Figure A5--A7 illustration of Leiden and naive splitting:  `cliquetest/Rimages_repetition.R`
+* Figure A8 and Table A5 simulation power: `cliquetest/Clique_power.R`
 
 
 
@@ -110,22 +110,22 @@ The `simulation` folder contains scripts for the simulation results using module
 
 #### 2.7.1 "A check of grouping exposure levels"
 
-- Figure A8 randomization test for grouping exposures: `realdata/exposure_grouping.R`
+- Figure A9 randomization test for grouping exposures: `realdata/exposure_grouping.R`
 
 #### 2.7.2 "Confounding factors"
 
-- Figure A9 degree confounding: `realdata/paper_plots.R`
+- Figure A10 degree confounding: `realdata/paper_plots.R`
 
 #### 2.7.3 "More results on the monotone hypothesis"
 
-- Figure A10 and Table A10 twice-median for 3 hypotheses: `realdata/real_3Hs_repetition.R`
+- Figure A11 and Table A10 twice-median for 3 hypotheses: `realdata/real_3Hs_repetition.R`
 - Table A11 Max AFU for beneficial hypothesis: `realdata/real_3Hs_5Hs_ExFUs.R`, setting `decreasingH0=TRUE, nH=3` 
 - Table A12 Max AFU for displacement hypothesis: `realdata/real_3Hs_5Hs_ExFUs.R`, setting `decreasingH0=FALSE, nH=3` 
 
 #### 2.7.4 "Monotone null hypothesis with six exposure levels"
 
-- Figure A11 histograms of focals: `realdata/real_5Hs_repetition.R`
-- Figure A12 two realizations of random focal algorithms: `realdata/random_focal_illustration.R`, setting `SEED_NUM` to be 2024 or 2025 and `HYPO_NUM = 5`.
+- Figure A12 histograms of focals: `realdata/real_5Hs_repetition.R`
+- Figure A13 two realizations of random focal algorithms: `realdata/random_focal_illustration.R`, setting `SEED_NUM` to be 2024 or 2025 and `HYPO_NUM = 5`.
 - Table A13 twice-median: `realdata/real_5Hs_repetition.R`
 - Table A14 Max AFU: `realdata/real_3Hs_5Hs_ExFUs.R`, setting `decreasingH0=TRUE, nH=5` 
 

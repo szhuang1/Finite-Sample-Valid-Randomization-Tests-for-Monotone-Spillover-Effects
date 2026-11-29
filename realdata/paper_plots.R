@@ -125,8 +125,8 @@ if (GEN_PLOT) {ggsave("degree_hist.pdf", plot = deg_plot, width = 6, height = 6)
 if (GEN_PLOT_png) { ggsave("degree_hist.png", plot = deg_plot, device = "png", width = 8, height = 8) } # prev: 6x6
 
 
-######### expository plots on degree vs exposure --- Figure A9
-# degree in treated and controlled units. (A9 left)
+######### expository plots on degree vs exposure --- Figure A10
+# degree in treated and controlled units. (A10 left)
 boxplot_deg_Treat = ggplot(Tr_exposures_deg %>% mutate(Tr = as.numeric(Tr)), aes(x = as.factor(Tr), y = deg)) + 
   theme_bw() + 
   geom_boxplot(fill = c("lightgreen", "firebrick4"), color = "black") +
@@ -141,7 +141,7 @@ if (GEN_PLOT) {ggsave("boxplot_degree_treat.pdf", plot = boxplot_deg_Treat, widt
 if (GEN_PLOT_png) {ggsave("boxplot_degree_treat.png", plot = boxplot_deg_Treat, width = 8, height = 8)}
 
 
-# degree in 4 levels of exposures. (A9 right)
+# degree in 4 levels of exposures. (A10 right)
 Tr_exposures_deg_expfactor = Tr_exposures_deg %>% 
   mutate(exposure = as.character(exposure))
 Tr_exposures_deg_expfactor[Tr_exposures_deg_expfactor$exposure == "3", "exposure"] = "[≥3]"

@@ -288,7 +288,7 @@ save(list = c("test_summ", "focal_units", "focal_assigns", "unit_assignedH_out")
 
 
 
-# 5. visualization --- Figure A4 and A5
+# 5. visualization --- Figure A5, A6 and A7
 library(ggplot2)
 library(patchwork)
 
@@ -475,7 +475,7 @@ filedir = "split_focal_plots"
 if (!dir.exists(filedir)) {dir.create(filedir, recursive = TRUE)}
 
 
-#### Figure A4
+#### Figure A5
 repid = 0
 visualize_netsplit_ggplot(glue::glue("repetitions_imgtemp/image{repid}.RData"),
                           glue::glue("split_focal_plots/netsplit_Leiden{repid}.{SAVE_FORMAT}"))
@@ -484,7 +484,7 @@ visualize_Hsplit_ggplot(cur_file, glue::glue("split_focal_plots/Hsplit_Leiden{re
 visualize_focals_ggplot(cur_file, glue::glue("split_focal_plots/focal_Leiden{repid}.{SAVE_FORMAT}"))
 
 
-#### Figure A5
+#### Figure A6
 repid = 1
 visualize_netsplit_ggplot(glue::glue("repetitions_imgtemp/image{repid}.RData"),
                           glue::glue("split_focal_plots/netsplit_Leiden{repid}.{SAVE_FORMAT}"))
@@ -493,7 +493,7 @@ visualize_Hsplit_ggplot(cur_file, glue::glue("split_focal_plots/Hsplit_Leiden{re
 visualize_focals_ggplot(cur_file, glue::glue("split_focal_plots/focal_Leiden{repid}.{SAVE_FORMAT}"))
 
 
-#### Figure A6
+#### Figure A7
 cur_file = glue::glue("repetitions_img/repid_Bern{NUNIF_BERN}_10krands_prevsplit.RData")
 visualize_Hsplit_ggplot(cur_file, glue::glue("split_focal_plots/Hsplit_prev_10krands.{SAVE_FORMAT}"))
 visualize_focals_ggplot(cur_file, glue::glue("split_focal_plots/focal_prev_10krands.{SAVE_FORMAT}"))

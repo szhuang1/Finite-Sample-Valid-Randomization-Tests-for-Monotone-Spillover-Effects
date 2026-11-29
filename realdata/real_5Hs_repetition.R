@@ -388,7 +388,7 @@ load(paste0(
 ))
 
 
-#### histograms of eligible and active fu --- Figure A11
+#### histograms of eligible and active fu --- Figure A12
 eli_fus = c()
 active_fus = c()
 fu_hist_all = c()

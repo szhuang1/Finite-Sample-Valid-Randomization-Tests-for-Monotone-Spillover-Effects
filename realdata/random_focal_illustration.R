@@ -3,7 +3,7 @@ gc()
 
 #################################### NOTE ######################################
 ####    `SEED_NUM` affects the randomness in the random focal algo
-####    `HYPO_NUM` set to be 3 gives Figure 8, and 5 gives Figure A12
+####    `HYPO_NUM` set to be 3 gives Figure 8, and 5 gives Figure A13
 SEED_NUM = 2024 # 2024 or 2025
 HYPO_NUM = 3 # 3 or 5
 ################################################################################
